@@ -19,7 +19,7 @@ The Open Source components are available under a MIT license.
 
 Name | Description | 
 ---  | ---         | 
-Adress Book| ￼Allows users to access a personal detailed contact list| 
+Address Book| ￼Allows users to access a personal detailed contact list| 
 Avatar| Allows registered users to manage pictures associated to their profile| 
 Blog | Blogging management | 
 Calendar |Share activities, events, and news on the portal| 
@@ -31,3 +31,15 @@ Survey |Allows users to post and manage polls|
 Token API |Invoke protected APIs through individual tokens| 
 User Registration|Provides login and access to the user's profile (complete with avatar and personal information) and additional services| 
 Web Dynamic Form |Enables the deployment and management of dynamic web forms with custom fields|
+
+
+--
+
+##Plugins##
+
+Name | Description | 
+---  | ---         | 
+Action Logger|Expands the existing log system to keep track of CMS activities| 
+Address Book | ￼Allows users to access a personal detailed contact list| 
+Avatar |Allows registered users to manage pictures associated to their profile￼| 
+Blog |Blogging management| 
