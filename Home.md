@@ -1,7 +1,7 @@
 -----
 The **Entando Components** project provides functionality of specific software elements called **Components** (or extensions). 
 
-```entando-components``` can add functionality to the Entando ```engine```, ```admin-console``` and ```portal-ui``` (apps components), or extend the functionality of the Entando ```engine```, and ```admin-console``` (plugins components), or extend the functionality of the ```portal-ui``` (bundles components).
+```entando-components``` can add functionality to the Entando ```engine```, ```admin-console``` and ```portal-ui``` (Apps components), or extend the functionality of the Entando ```engine```, and ```admin-console``` (Plugins components), or extend the functionality of the ```portal-ui``` (Bundles components).
 
 The **Entando Components** are:
 
