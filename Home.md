@@ -9,7 +9,7 @@ The **Entando Components** are:
 
 * **Plugins** are components which extend functionality of **engine**, and **admin-console** core components.
 
-* **UI Bundles** are components which contain the application part and a view serviceextend functionality of **portal-ui** core component and/or views’ functionality of the other Entando components. 
+* **UI Bundles** are components which contain the application part and a view service. They extend functionality of **portal-ui** core component and/or views’ functionality of the other Entando components. 
 
 A Plugin and one or more Bundles build an App.
 
@@ -79,6 +79,15 @@ Web Mail | lets users view and handle their email in the portal |
 Widget Utils |A specialized iFrame widget that allows posting of any remote html content, and redisplay of any deployed widget in any portal pages |
 Component Installer | Similar to the Template Engine, the new Component Installer allows users to install, edit and manage components (basic Plugins, UI Bundles, Apps) directly from the admin area without having to configure a POM file|
 
-##UI Bundles##
+--
 
-UI Bundles are components which contain the application part and  a view service.
+##Bundles##
+
+Name | Description | 
+---  | ---         | 
+Content-Type Bundles| Let you quickly install Content Types and everything else closely related to them|
+Widget Bundles | Let you quickly have the best way to reuse a Widget in an infinite number of applications.|
+Plugin Bundles (Apps)| |
+Misc Bundles |  | 
+
+
