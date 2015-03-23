@@ -76,3 +76,5 @@ Web Form | Creates web forms with approval steps and customized workflows |
 Web Mail | lets users view and handle their email in the portal |
 Widget Utils |A specialized iFrame widget that allows posting of any remote html content, and redisplay of any deployed widget in any portal pages |
 
+##Bundles##
+
