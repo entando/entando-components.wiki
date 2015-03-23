@@ -5,11 +5,11 @@ The **Entando Components** project provides functionality of specific software e
 
 The **Entando Components** are:
 
-* **Apps** extend functionality of **engine**, **admin-console** and **portal-ui** core components. Apps are   composed of business logic, and one or more views. 
+* **Apps** are components which extend functionality of **engine**, **admin-console** and **portal-ui** core components. Apps are   composed of business logic, and one or more views. 
 
-* **Plugins** extend functionality of **engine**, and **admin-console** core components.
+* **Plugins** are components which extend functionality of **engine**, and **admin-console** core components.
 
-* **UI Bundles** extend functionality of **portal-ui** core component and/or views’ functionality of the other Entando components.
+* **UI Bundles** are components which contain the application part and a view serviceextend functionality of **portal-ui** core component and/or views’ functionality of the other Entando components. 
 
 A Plugin and one or more Bundles build an App.
 
