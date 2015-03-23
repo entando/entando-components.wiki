@@ -9,7 +9,7 @@ The **Entando Components** are:
 
 * **Plugins** are components which extend functionality of **engine**, and **admin-console** core components.
 
-* **UI Bundles** are components which contain the application part and a view service. They extend functionality of **portal-ui** core component and/or views’ functionality of the other Entando components. 
+* **UI Bundles** are components which contain the application part and a view service. They are web solutions which extend functionality of **portal-ui** core component and/or views’ functionality of the other Entando components. 
 
 A Plugin and one or more Bundles build an App.
 
@@ -88,6 +88,7 @@ Name | Description |
 Content-Type Bundles| Let you quickly install Content Types and everything else closely related to them|
 Widget Bundles | Let you quickly have the best way to reuse a Widget in an infinite number of applications.|
 Plugin Bundles (Apps)| |
+Theme Bundles | |
 Misc Bundles |  | 
 
 
