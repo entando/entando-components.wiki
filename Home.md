@@ -86,9 +86,9 @@ Component Installer | Similar to the Template Engine, the new Component Installe
 Name | Description | 
 ---  | ---         | 
 Content-Type Bundles| Let you quickly install Content Types and everything else closely related to them|
-Widget Bundles | Let you quickly have the best way to reuse a Widget in an infinite number of applications.|
-Plugin Bundles (Apps)| |
-Theme Bundles | |
-Misc Bundles |  | 
+Widget Bundles | They are the best way to reuse a Widget in an infinite number of applications.|
+Plugin Bundles (Apps)| They provide the Front-end part to an Entando Plugin component |
+Theme Bundles | They include the JSP and database part of a Page Model, plus any needed CSS and Label|
+Misc Bundles | They provide an easy way of including additional frameworks or technologies to the Front-end part of an Entando based web application and/or website | 
 
 
