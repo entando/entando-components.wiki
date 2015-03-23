@@ -1,5 +1,7 @@
 -----
-The **Entando Components** project provides functionality of specific software elements called **Components** (or extensions), useful to extend basic Entando features and/or to improve custom applications.
+The **Entando Components** project provides functionality of specific software elements called **Components** (or extensions). 
+
+```entando-components``` can add functionality to the Entando ```engine```, ```admin-console``` and ```portal-ui``` (apps components), or extend the functionality of the Entando ```engine```, and ```admin-console``` (plugins components), or extend the functionality of the ```portal-ui``` (bundles components).
 
 The **Entando Components** are:
 
@@ -27,7 +29,7 @@ Tag Cloud | Group content by tag and category|
 Faceted Navigation|Allows the integration of multidimensional classification within Entando based portals | 
 Newsletter |Allows specific email services to registered users| 
 RSS | Shows portal content in RSS format | 
-Survey |Allows users to post and manage polls| 
+Survey |Allows users to post and manage questionnaires and surveys| 
 Token API |Invoke protected APIs through individual tokens| 
 User Registration|Provides login and access to the user's profile (complete with avatar and personal information) and additional services| 
 Web Dynamic Form |Enables the deployment and management of dynamic web forms with custom fields|
