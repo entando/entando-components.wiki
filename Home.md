@@ -15,6 +15,8 @@ A Plugin and one or more Bundles build an App.
 
 The Open Source components are available under a MIT license. 
 
+In the following Tables, Apps, Plugins and Bundles components are listed.
+
 --
 
 ##Apps##
