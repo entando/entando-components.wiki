@@ -1,3 +1,2 @@
 - [Home](https://github.com/entando/entando-components/wiki)
- - [How The Components Work](How-The-Components-Work)
- - [How To Use The Components](How-To-Use-The-Components)
+
