@@ -21,14 +21,11 @@ Plugins, and Bundles components, right now available, are listed in the followin
 
 Name | Description | 
 ---  | ---         | 
-
 Action Logger|Expands the existing log system to keep track of CMS activities| 
 Address Book| ￼Allows users to access a personal detailed contact list| 
 Avatar| Allows registered users to manage pictures associated to their profile| 
-
-
 Blog | Blogging management | 
-Calendar |Share activities, events, and news on the portal| 
+Calendar | Share activities, events, and news on the portal| 
 Tag Cloud | Group content by tag and category| 
 Faceted Navigation|Allows the integration of multidimensional classification within Entando based portals | 
 Survey |Allows users to post and manage questionnaires and surveys| 
@@ -43,7 +40,7 @@ CMS Tag Cloud | Group content by tag and category|
 Collaboration |Creates a dedicated area where users may post and vote ideas| 
 Content Feedback |Allows users to provide their feedback| 
 Content Versioning | Manages the versioning of portal content, storing the history of performed operations|
-Content Scheduler |
+Content Scheduler | Manages the schedule of the content's publishing |
 Content Workflow |Extends the basic CMS workflow and allows customizable workflows for content categories|
 Email Sender  | Provides the basis for Registration Forms and Newsletter services, and all plugins that require sending email, eg, User Registration forms, Web Forms, Newsletters, etc.|
 Ehcache Connector|enables the use of Ehcache as system library|
@@ -62,12 +59,12 @@ Widget Utils |A specialized iFrame widget that allows posting of any remote html
 
 --
 
-##Bundles##
+## Bundles ##
 
 Name | Description | 
 ---  | ---         | 
 Content-Type Bundles| Let you quickly install Content Types and everything else closely related to them|
-Widget Bundles | They are the best way to reuse a Widget in an infinite number of applications.|
+Widget Bundles | They are the best way to reuse a Widget in an infinite number of applications |
 Plugin Bundles (Apps)| They provide the Front-end part to an Entando Plugin component |
 Theme Bundles | They include the JSP and database part of a Page Model, plus any needed CSS and Label|
 Misc Bundles | They provide an easy way of including additional frameworks or technologies to the Front-end part of an Entando based web application and/or website | 
