@@ -3,7 +3,7 @@ The **Entando Components** project provides specific software elements called **
 
 ```entando-components``` can add functionality to the Entando ```engine```, ```admin-console``` and ```portal-ui``` or extend only the functionality of the ```portal-ui```.
 
-The **Entando Components** v4.3 are:
+The **Entando Components** **v4.3** are:
 
 * **Plugins** are components which extend functionality of **engine**, **admin-console**, and ```portal-ui```core components.
 
@@ -17,7 +17,7 @@ Plugins, and Bundles components, right now available, are listed in the followin
 
 --
 
-##Apps##
+## Apps ##
 
 Name | Description | 
 ---  | ---         | 
