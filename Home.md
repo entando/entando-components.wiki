@@ -1,21 +1,19 @@
 -----
-The **Entando Components** project provides specific software elements called **Components** (or extensions). 
+The **Entando Components** project provides specific software elements called **Components**.
 
-```entando-components``` can add functionality to the Entando ```engine```, ```admin-console``` and ```portal-ui``` (Apps), or extend the functionality of the Entando ```engine```, and ```admin-console``` (Plugins), or extend the functionality of the ```portal-ui``` (Bundles).
+```entando-components``` can add functionality to the Entando ```engine```, ```admin-console``` and ```portal-ui``` or extend only the functionality of the ```portal-ui```.
 
-The **Entando Components** are:
+The **Entando Components** v4.3 are:
 
-* **Apps** are components which extend functionality of **engine**, **admin-console** and **portal-ui** core components. Apps are composed of business logic, and one or more views. 
-
-* **Plugins** are components which extend functionality of **engine**, and **admin-console** core components.
+* **Plugins** are components which extend functionality of **engine**, **admin-console**, and ```portal-ui```core components.
 
 * **UI Bundles** are components which contain the application part and a view service. They are web solutions which extend functionality of **portal-ui** core component and/or views' functionality of the other Entando components. 
 
-A Plugin and one or more Bundles build an App.
+The previous version of the Entando (v4.2) included the Apps in addition of the Plugins and Bundles.
 
 The Open Source components are available under a MIT license. 
 
-Apps, Plugins, and Bundles components, right now available, are listed in the following Tables.
+Plugins, and Bundles components, right now available, are listed in the following Tables.
 
 --
 
