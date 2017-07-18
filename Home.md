@@ -5,7 +5,7 @@ The **Entando Components** project provides specific software elements called **
 
 The **Entando Components** **v4.3** are:
 
-* **Plugins** are components which extend functionality of **engine**, **admin-console**, and ```portal-ui```core components.
+* **Plugins** are components which extend functionality of **engine**, **admin-console**, and **portal-ui** core components.
 
 * **UI Bundles** are components which contain the application part and a view service. They are web solutions which extend functionality of **portal-ui** core component and/or views' functionality of the other Entando components. 
 
