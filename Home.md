@@ -25,25 +25,25 @@ Action Logger|Expands the existing log system to keep track of CMS activities|
 Address Book| ￼Allows users to access a personal detailed contact list| 
 Avatar| Allows registered users to manage pictures associated to their profile| 
 Blog | Blogging management | 
-Calendar | Shares activities, events, and news on the portal| 
+Calendar | Shares activities, events, and news on the web application| 
 CAS Client | provides authentication against an external CAS authentication server |
 CMS Tag Cloud | Groups content by tag and category| 
 Collaboration |Creates a dedicated area where users may post and vote ideas| 
 Content Feedback |Allows users to provide their feedback| 
-Content Versioning | Manages the versioning of portal content, storing the history of performed operations|
+Content Versioning | Manages the versioning of web applications content, storing the history of performed operations|
 Content Scheduler | Manages the schedule of the content's publishing |
 Content Workflow |Extends the basic CMS workflow and allows customizable workflows for content categories|
-Faceted Navigation|Allows the integration of multidimensional classification within Entando based portals | 
+Faceted Navigation|Allows the integration of multidimensional classification within Entando based web application | 
 Georeferenced Content | Allows geotag content according to the coordinates attribute |
 LDAP Connector| Allows centralized authentication and user group management |
 Mail Senders  | Provides the basis for Registration Forms and Newsletter services, and all plugins that require sending email, eg, User Registration forms, Web Forms, Newsletters, etc.|
-RSS | Shows portal content in RSS format | 
-RSS Aggregator | Shows portal contents in RSS format and allow importing and publishing content from other portals in RSS format |
+RSS | Shows application content in RSS format | 
+RSS Aggregator | Shows application contents in RSS format and allow importing and publishing content from other web applications in RSS format |
 Survey | Allows users to post and manage questionnaires and surveys |
 Token API | Invokes protected APIs through individual tokens |
 User Registration | Provides login and access to the user's profile (complete with avatar and personal information) and additional services |
 Web Dynamic Forms | Enables the deployment and management of dynamic web forms with custom fields|
-Widget Utils | Provides a specialized iFrame widget that allows posting of any remote html content, and redisplay of any deployed widget in any portal pages |
+Widget Utils | Provides a specialized iFrame widget that allows posting of any remote html content, and redisplay of any deployed widget in any web application pages |
 
 
 --
